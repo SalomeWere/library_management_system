@@ -1,0 +1,4 @@
+Member_ID;Book_ID;Loan_ID;Fee;Reason;Amount_settled;Penalty_date;Book_condition
+9;2;2;3.00;Late return;0.00;2025-11-10;New
+14;6;6;20.00;Late return;0.00;2025-01-01;New
+;;;;;;;
